@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "feature_flag": true,
+  "max_connections": 100,
+  "api_endpoint": "https://api.example.com/v2",
+  "build_number": 42
+}
